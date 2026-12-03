@@ -17010,22 +17010,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "47b9e119-7132-4e65-abed-2bd52674e710")
+			(uuid "47b9e119-7132-4e65-abed-2bd52674e711")
 		)
 		(pin "2"
-			(uuid "17195827-0508-4996-b1e3-668795e8f30e")
+			(uuid "17195827-0508-4996-b1e3-668795e8f30f")
 		)
 		(pin "3"
-			(uuid "29b5acd0-a693-4c1e-b8a9-5fdc4eba8d6a")
+			(uuid "29b5acd0-a693-4c1e-b8a9-5fdc4eba8d6b")
 		)
 		(pin "4"
-			(uuid "4590e5a2-7b12-47c5-bf2b-bf567b602cf6")
+			(uuid "4590e5a2-7b12-47c5-bf2b-bf567b602cf7")
 		)
 		(pin "5"
-			(uuid "358c8554-e2d7-4334-aa73-cd9263fc1ae2")
+			(uuid "358c8554-e2d7-4334-aa73-cd9263fc1ae3")
 		)
 		(pin "6"
-			(uuid "4d302ab1-28eb-4bf3-ab2b-1bb4a086cd18")
+			(uuid "4d302ab1-28eb-4bf3-ab2b-1bb4a086cd19")
 		)
 		(pin "10"
 			(uuid "4524709c-aed0-4b51-a91c-716e6a041bb4")
@@ -17046,10 +17046,10 @@
 			(uuid "8958e809-c7f4-4707-876f-a8851070aed5")
 		)
 		(pin "14"
-			(uuid "df0fa8d8-d9f3-43a3-be3b-1236d4e6d2e9")
+			(uuid "df0fa8d8-d9f3-43a3-be3b-1236d4e6d2ea")
 		)
 		(pin "7"
-			(uuid "bf908607-bc35-42d1-a99c-0c90ea31e120")
+			(uuid "bf908607-bc35-42d1-a99c-0c90ea31e121")
 		)
 		(instances
 			(project "AppleII"
